@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supply Chain Agent System</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Supply Chain Multi-Agent System</h1>
+            <p>Describe your needs, and our agents will source the best supplier.</p>
+        </header>
+
+        <main>
+            <div class="input-section glass-panel">
+                <textarea id="instructionInput" placeholder="E.g., We need 100 units of widgets under $50 each with a lead time of less than 7 days."></textarea>
+                <button id="runAgentsBtn">Deploy Agents</button>
+            </div>
+
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <h2>Agent Output</h2>
+                
+                <div class="agent-card glass-panel" id="agent1Card">
+                    <h3>🧠 Agent 1: Requirement Extraction</h3>
+                    <div class="content" id="agent1Content">Waiting to start...</div>
+                </div>
+
+                <div class="agent-card glass-panel" id="agent2Card">
+                    <h3>🔍 Agent 2: Supplier Matching</h3>
+                    <div class="content" id="agent2Content">Waiting to start...</div>
+                </div>
+
+                <div class="agent-card glass-panel" id="agent3Card">
+                    <h3>✉️ Agent 3: Action & Email</h3>
+                    <div class="content" id="agent3Content">Waiting to start...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
